@@ -1,2 +1,5 @@
 src/*.csv
 src/*.pkl
+src/*.log
+src/*.pkl
+src/*.csv
